@@ -1,0 +1,1 @@
+Group project at University of Sydney for ENG2112. It is a supervised machine learning task, where we chose to look at forecasting rain with various variables including temperature, location etc. Looking at machine learning which looks at overtime such as LSTM and CNN>
